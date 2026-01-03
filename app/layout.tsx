@@ -5,11 +5,18 @@ import Script from "next/script";
 
 const inter = Inter({ subsets: ["latin"] });
 
+const siteUrl = "https://pestel-chi.vercel.app";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "🌍 Análise PESTEL: Guia Estratégico e Aplicações no Mercado Moderno",
   description: "Essas fontes exploram o papel transformador da tecnologia e de análises estratégicas no cenário econômico atual, com foco especial no mercado brasileiro e global.",
   manifest: "/manifest.json",
   themeColor: "#FF8000",
+  keywords: ["PESTEL", "Análise Estratégica", "Mercado Brasileiro", "Setor Bancário", "Energia Solar", "Estratégia", "NotebookLM"],
+  authors: [{ name: "Araguaci", url: "https://github.com/araguaci" }],
+  creator: "Araguaci",
+  publisher: "Artes do Sul",
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
@@ -24,6 +31,41 @@ export const metadata: Metadata = {
     apple: [
       { url: "/icon-192x192.png", sizes: "192x192", type: "image/png" },
     ],
+  },
+  openGraph: {
+    type: "website",
+    locale: "pt_BR",
+    url: siteUrl,
+    siteName: "Análise PESTEL",
+    title: "🌍 Análise PESTEL: Guia Estratégico e Aplicações no Mercado Moderno",
+    description: "Essas fontes exploram o papel transformador da tecnologia e de análises estratégicas no cenário econômico atual, com foco especial no mercado brasileiro e global.",
+    images: [
+      {
+        url: `${siteUrl}/icon-512x512.png`,
+        width: 512,
+        height: 512,
+        alt: "Análise PESTEL - Guia Estratégico",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "🌍 Análise PESTEL: Guia Estratégico e Aplicações no Mercado Moderno",
+    description: "Essas fontes exploram o papel transformador da tecnologia e de análises estratégicas no cenário econômico atual, com foco especial no mercado brasileiro e global.",
+    images: [`${siteUrl}/icon-512x512.png`],
+    creator: "@artesdosul",
+    site: "@artesdosul",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
   other: {
     "mobile-web-app-capable": "yes",
