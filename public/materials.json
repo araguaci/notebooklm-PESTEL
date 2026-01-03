@@ -1,5 +1,77 @@
 {
-  "materials": [],
+  "materials": [
+    {
+      "id": "relatorio-estrategico-analise-pestel",
+      "title": "Relatório Estratégico",
+      "description": "Análise PESTEL Comparativa dos Setores Financeiro e de Energia Fotovoltaica no Brasil.",
+      "type": "document",
+      "file": "relatorio-estrategico-analise-pestel.md",
+      "category": "documentos",
+      "tags": ["PESTEL", "Análise Estratégica", "Mercado Brasileiro", "Setor Bancário", "Energia Solar", "Estratégia"]
+    },
+    {
+      "id": "pestel-compasso-estrategico",
+      "title": "PESTEL: O Compasso Estratégico",
+      "description": "Documento em PDF que apresenta a análise PESTEL como uma ferramenta estratégica fundamental para tomada de decisões empresariais.",
+      "type": "document",
+      "file": "PESTEL_o-compasso-estrategico.pdf",
+      "category": "documentos",
+      "tags": ["PESTEL", "Estratégia", "PDF", "Guia"]
+    },
+    {
+      "id": "analise-pestel-sua-bussola",
+      "title": "Análise PESTEL: Sua Bússola",
+      "description": "Vídeo explicativo sobre como utilizar a análise PESTEL como ferramenta de orientação estratégica para negócios.",
+      "type": "video",
+      "file": "analise-pestel-sua-bussola.mp4",
+      "category": "videos",
+      "tags": ["PESTEL", "Vídeo", "Tutorial", "Estratégia"]
+    },
+    {
+      "id": "pestel-mapa-decisoes-estrategicas",
+      "title": "PESTEL: O Mapa para Decisões Estratégicas Reais",
+      "description": "Áudio explicativo sobre como a análise PESTEL serve como um mapa para tomada de decisões estratégicas efetivas.",
+      "type": "audio",
+      "file": "pestel-o-mapa-para-decisoes-estrategicas-reais.m4a",
+      "category": "audios",
+      "tags": ["PESTEL", "Áudio", "Estratégia", "Decisões"]
+    },
+    {
+      "id": "analise-pestel-setor-solar-brasileiro",
+      "title": "Análise PESTEL: Setor Solar Brasileiro",
+      "description": "Infográfico visual apresentando a análise PESTEL aplicada ao setor de energia solar no Brasil.",
+      "type": "image",
+      "file": "analise-pestel-setor-solar-brasileiro.png",
+      "category": "imagens",
+      "tags": ["PESTEL", "Energia Solar", "Brasil", "Infográfico"]
+    },
+    {
+      "id": "pestel-fatores-energia-solar-brasil",
+      "title": "PESTEL: Fatores e Energia Solar no Brasil",
+      "description": "Visualização gráfica dos fatores PESTEL que influenciam o setor de energia solar no mercado brasileiro.",
+      "type": "image",
+      "file": "pestel-fatores-e-energia-solar-no-brasil.png",
+      "category": "imagens",
+      "tags": ["PESTEL", "Energia Solar", "Brasil", "Fatores"]
+    },
+    {
+      "id": "radar-estrategico-pestel-negocios",
+      "title": "Radar Estratégico PESTEL para Negócios",
+      "description": "Diagrama em formato de radar apresentando os fatores PESTEL e sua aplicação estratégica em negócios.",
+      "type": "image",
+      "file": "radar-estrategico-pestel-para-negocios.png",
+      "category": "imagens",
+      "tags": ["PESTEL", "Radar", "Estratégia", "Negócios"]
+    },
+    {
+      "id": "mind-map-pestel",
+      "title": "Mapa Mental PESTEL",
+      "description": "Mapa mental visual representando a estrutura e os componentes da análise PESTEL.",
+      "type": "image",
+      "file": "mind-map.png",
+      "category": "imagens",
+      "tags": ["PESTEL", "Mapa Mental", "Visualização"]
+    }
+  ],
   "notebooks": []
 }
-
